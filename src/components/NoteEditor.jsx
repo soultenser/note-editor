@@ -19,7 +19,7 @@ function NoteEditor() {
   const [paragraphState, setParagraphState] = useParagraph();
   const { noteObject, setNoteObject, createNewNoteObject } = useNoteObject();
 
-  const draft = getDraft();
+  const draft = getDraft() ?? { state: false, draft_note: "" };
   // on component load
   useEffect(() => {
     if (draft?.state === false && !("id" in noteObject)) {
