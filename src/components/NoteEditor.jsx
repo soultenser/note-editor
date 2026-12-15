@@ -22,7 +22,7 @@ function NoteEditor() {
   const draft = getDraft();
   // on component load
   useEffect(() => {
-    if (draft.state === false && !("id" in noteObject)) {
+    if (draft?.state === false && !("id" in noteObject)) {
       setNoteObject(createNewNoteObject());
     }
   }, []);
